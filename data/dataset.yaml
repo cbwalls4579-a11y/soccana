@@ -1,0 +1,52 @@
+# SoccerNet Keypoint Detection Dataset Configuration
+# YOLOv8-Pose compatible dataset.yaml
+
+path: data
+
+train: images/train
+val: images/valid
+test: images/test
+
+# Number of classes
+nc: 1
+
+# Class names
+names:
+  0: pitch
+
+# Keypoint shape: [29 keypoints, 3 values per keypoint (x, y, visibility)]
+# Visibility: 2 = visible, 0 = not visible
+kpt_shape: [29, 3]
+
+# Keypoint flip indices for horizontal flip augmentation
+# Maps each keypoint to its symmetric counterpart when image is flipped
+flip_idx:
+  - 16  # 0_sideline_top_left <-> 16_sideline_top_right
+  - 25  # 9_sideline_bottom_left <-> 25_sideline_bottom_right
+  - 9
+  - 0
+  - 18  # big_rect_left_top_pt1 <-> big_rect_right_top_pt1
+  - 17
+  - 20  # big_rect_left_bottom_pt1 <-> big_rect_right_bottom_pt1
+  - 19
+  - 22  # small_rect_left_top_pt1 <-> small_rect_right_top_pt1
+  - 21
+  - 24  # small_rect_left_bottom_pt1 <-> small_rect_right_bottom_pt1
+  - 23
+  - 12  # center_line_top <-> center_line_bottom
+  - 11
+  - 14  # center_circle_top <-> center_circle_bottom
+  - 13
+  - 28  # center_circle_right <-> center_circle_left
+  - 27
+  - 26  # right_semicircle_left <-> left_semicircle_right
+  - 10
+  - 1   # big_rect_left_top_pt2
+  - 2   # big_rect_left_top_pt2
+  - 3   # big_rect_left_bottom_pt2
+  - 4   # big_rect_left_bottom_pt2
+  - 5   # small_rect_left_top_pt2
+  - 6   # small_rect_left_top_pt2
+  - 7   # small_rect_left_bottom_pt2
+  - 8   # small_rect_left_bottom_pt2
+  - 15  # field_center (no flip, stays same)
