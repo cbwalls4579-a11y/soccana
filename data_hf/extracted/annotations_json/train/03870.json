@@ -1,0 +1,101 @@
+{
+  "image_info": {
+    "file_name": "03870.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\03870.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.8214959490740741
+  },
+  "keypoints": {
+    "19_big_rect_right_bottom_pt1": [
+      0.43612131132098353,
+      0.27667557935902154
+    ],
+    "23_small_rect_right_bottom_pt1": [
+      0.47729981255063053,
+      0.6907900884510308
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.546218752861023,
+        "y": 0.4982222318649292
+      },
+      {
+        "x": 0.5452109575271606,
+        "y": 1.0
+      }
+    ],
+    "Goal right post right": [
+      {
+        "x": 0.5010156035423279,
+        "y": 0.9232221841812134
+      },
+      {
+        "x": 0.49900779128074646,
+        "y": 0.17679166793823242
+      }
+    ],
+    "Goal right crossbar": [
+      {
+        "x": 0.49900779128074646,
+        "y": 0.17679166793823242
+      },
+      {
+        "x": 0.546218752861023,
+        "y": 0.5017916560173035
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.40860939025878906,
+        "y": 0.0
+      },
+      {
+        "x": 0.5080468654632568,
+        "y": 1.0
+      },
+      {
+        "x": 0.5000156164169312,
+        "y": 0.9410833716392517
+      }
+    ],
+    "Big rect. right bottom": [
+      {
+        "x": 0.42869529128074646,
+        "y": 0.27679166197776794
+      },
+      {
+        "x": 1.0,
+        "y": 0.26786109805107117
+      }
+    ],
+    "Small rect. right bottom": [
+      {
+        "x": 0.46686720848083496,
+        "y": 0.691069483757019
+      },
+      {
+        "x": 1.0,
+        "y": 0.6767916679382324
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 2,
+  "annotation_format": "SoccerNet_unified_v1"
+}

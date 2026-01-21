@@ -1,0 +1,83 @@
+{
+  "image_info": {
+    "file_name": "14248.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\14248.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.4796875,
+    "center_y": 0.712962962962963,
+    "width": 0.959375,
+    "height": 0.5740740740740741,
+    "x_min": 0.0,
+    "y_min": 0.42592592592592593,
+    "x_max": 0.959375,
+    "y_max": 1.0,
+    "area": 0.5507523148148148,
+    "contour_area": 0.4824180169753086
+  },
+  "keypoints": {
+    "22_small_rect_right_top_pt2": [
+      0.9505837753303736,
+      0.6448341950841817
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.8913958072662354,
+        "y": 0.40690740942955017
+      },
+      {
+        "x": 0.8773593902587891,
+        "y": 0.9097962975502014
+      }
+    ],
+    "Goal right crossbar": [
+      {
+        "x": 0.8957135677337646,
+        "y": 0.40307408571243286
+      },
+      {
+        "x": 0.0,
+        "y": 0.4165092408657074
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 1.0,
+        "y": 0.8906018137931824
+      },
+      {
+        "x": 0.09136458486318588,
+        "y": 1.0
+      }
+    ],
+    "Small rect. right top": [
+      {
+        "x": 0.9507760405540466,
+        "y": 0.6449166536331177
+      },
+      {
+        "x": 1.0,
+        "y": 0.6660277843475342
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.9493228793144226,
+        "y": 0.6449259519577026
+      },
+      {
+        "x": 0.0,
+        "y": 0.7140092849731445
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 1,
+  "annotation_format": "SoccerNet_unified_v1"
+}

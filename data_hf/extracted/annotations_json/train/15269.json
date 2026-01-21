@@ -1,0 +1,101 @@
+{
+  "image_info": {
+    "file_name": "15269.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\15269.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.7379629629629629,
+    "width": 1.0,
+    "height": 0.5240740740740741,
+    "x_min": 0.0,
+    "y_min": 0.4759259259259259,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 0.5240740740740741,
+    "contour_area": 0.39375385802469137
+  },
+  "keypoints": {
+    "2_big_rect_left_top_pt2": [
+      0.379648203226802,
+      0.5620077499866688
+    ],
+    "7_small_rect_left_bottom_pt1": [
+      0.3836516218274003,
+      0.8047408141482115
+    ],
+    "10_left_semicircle_right": [
+      1.0,
+      0.5693426132202148
+    ]
+  },
+  "original_lines": {
+    "Circle left": [
+      {
+        "x": 0.6897603869438171,
+        "y": 0.5735926032066345
+      },
+      {
+        "x": 1.0,
+        "y": 0.5693426132202148
+      }
+    ],
+    "Big rect. left main": [
+      {
+        "x": 0.39873960614204407,
+        "y": 0.5629073977470398
+      },
+      {
+        "x": 1.0,
+        "y": 0.5912407040596008
+      }
+    ],
+    "Big rect. left top": [
+      {
+        "x": 0.0,
+        "y": 0.5612407326698303
+      },
+      {
+        "x": 0.3987239599227905,
+        "y": 0.5620462894439697
+      }
+    ],
+    "Side line left": [
+      {
+        "x": 0.0,
+        "y": 0.7199999690055847
+      },
+      {
+        "x": 1.0,
+        "y": 0.9408796429634094
+      }
+    ],
+    "Small rect. left bottom": [
+      {
+        "x": 0.40881770849227905,
+        "y": 0.8019351959228516
+      },
+      {
+        "x": 1.0,
+        "y": 0.7360277771949768
+      }
+    ],
+    "Small rect. left main": [
+      {
+        "x": 0.0,
+        "y": 0.597083330154419
+      },
+      {
+        "x": 1.0,
+        "y": 0.7003981471061707
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 3,
+  "annotation_format": "SoccerNet_unified_v1"
+}

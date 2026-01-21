@@ -1,0 +1,103 @@
+{
+  "image_info": {
+    "file_name": "00815.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\valid\\00815.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.9590779320987655
+  },
+  "keypoints": {
+    "24_small_rect_right_bottom_pt2": [
+      0.9317265748977661,
+      0.5711111426353455
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.5241328477859497,
+        "y": 0.10609722137451172
+      },
+      {
+        "x": 0.5266718864440918,
+        "y": 0.0
+      }
+    ],
+    "Goal right post right": [
+      {
+        "x": 0.9863203167915344,
+        "y": 0.29119443893432617
+      },
+      {
+        "x": 1.0,
+        "y": 0.0
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.2651015520095825,
+        "y": 0.0
+      },
+      {
+        "x": 1.0,
+        "y": 0.3002222180366516
+      }
+    ],
+    "Big rect. right main": [
+      {
+        "x": 0.0,
+        "y": 0.8803610801696777
+      },
+      {
+        "x": 0.2232031375169754,
+        "y": 1.0
+      }
+    ],
+    "Small rect. right top": [
+      {
+        "x": 0.0,
+        "y": 0.029347220435738564
+      },
+      {
+        "x": 0.14955468475818634,
+        "y": 0.0
+      }
+    ],
+    "Small rect. right bottom": [
+      {
+        "x": 0.9317265748977661,
+        "y": 0.5711111426353455
+      },
+      {
+        "x": 1.0,
+        "y": 0.5530555844306946
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.0,
+        "y": 0.1467222273349762
+      },
+      {
+        "x": 0.9317265748977661,
+        "y": 0.5711111426353455
+      }
+    ]
+  },
+  "dataset_split": "valid",
+  "total_keypoints": 1,
+  "annotation_format": "SoccerNet_unified_v1"
+}

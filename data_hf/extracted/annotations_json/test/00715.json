@@ -1,0 +1,63 @@
+{
+  "image_info": {
+    "file_name": "00715.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\test\\00715.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.9941965663580247
+  },
+  "keypoints": {
+    "5_small_rect_left_top_pt1": [
+      0.5913767692399396,
+      0.15575150466770618
+    ]
+  },
+  "original_lines": {
+    "Side line left": [
+      {
+        "x": 0.0,
+        "y": 0.21052777767181396
+      },
+      {
+        "x": 1.0,
+        "y": 0.11790277808904648
+      }
+    ],
+    "Small rect. left top": [
+      {
+        "x": 0.608218789100647,
+        "y": 0.1606527715921402
+      },
+      {
+        "x": 1.0,
+        "y": 0.2746666669845581
+      }
+    ],
+    "Small rect. left main": [
+      {
+        "x": 0.0,
+        "y": 0.47595834732055664
+      },
+      {
+        "x": 1.0,
+        "y": 0.37263888120651245
+      }
+    ]
+  },
+  "dataset_split": "test",
+  "total_keypoints": 1,
+  "annotation_format": "SoccerNet_unified_v1"
+}

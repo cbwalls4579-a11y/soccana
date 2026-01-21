@@ -1,0 +1,97 @@
+{
+  "image_info": {
+    "file_name": "08156.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\08156.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.9957146990740741
+  },
+  "keypoints": {
+    "21_small_rect_right_top_pt1": [
+      0.9183435403573424,
+      0.7916159806097509
+    ],
+    "22_small_rect_right_top_pt2": [
+      0.8663420999595818,
+      0.47342796902974466
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.6348437070846558,
+        "y": 0.798069417476654
+      },
+      {
+        "x": 0.6372343301773071,
+        "y": 0.6219860911369324
+      }
+    ],
+    "Goal right post right": [
+      {
+        "x": 0.24701562523841858,
+        "y": 0.817152738571167
+      },
+      {
+        "x": 0.23985937237739563,
+        "y": 0.6453194618225098
+      }
+    ],
+    "Goal right crossbar": [
+      {
+        "x": 0.6360390782356262,
+        "y": 0.6219860911369324
+      },
+      {
+        "x": 0.23866406083106995,
+        "y": 0.6474444270133972
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.0,
+        "y": 0.8383750319480896
+      },
+      {
+        "x": 1.0,
+        "y": 0.7874583005905151
+      }
+    ],
+    "Small rect. right top": [
+      {
+        "x": 0.8663516044616699,
+        "y": 0.47348612546920776
+      },
+      {
+        "x": 0.9176640510559082,
+        "y": 0.7874583005905151
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.8651562929153442,
+        "y": 0.47348612546920776
+      },
+      {
+        "x": 0.0,
+        "y": 0.515916645526886
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 2,
+  "annotation_format": "SoccerNet_unified_v1"
+}

@@ -1,0 +1,101 @@
+{
+  "image_info": {
+    "file_name": "07546.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\07546.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.7785281635802469
+  },
+  "keypoints": {
+    "3_big_rect_left_bottom_pt1": [
+      0.6065487714447119,
+      0.22443765079172284
+    ],
+    "7_small_rect_left_bottom_pt1": [
+      0.6427811590734039,
+      0.08137548192697507
+    ],
+    "8_small_rect_left_bottom_pt2": [
+      0.9899770127032719,
+      0.07187502411445947
+    ]
+  },
+  "original_lines": {
+    "Goal left post right": [
+      {
+        "x": 0.6608750224113464,
+        "y": 0.0
+      },
+      {
+        "x": 0.6608229279518127,
+        "y": 0.010064815171062946
+      }
+    ],
+    "Goal left post left ": [
+      {
+        "x": 0.651437520980835,
+        "y": 0.0
+      },
+      {
+        "x": 0.6509948372840881,
+        "y": 0.044898148626089096
+      }
+    ],
+    "Small rect. left main": [
+      {
+        "x": 0.904968798160553,
+        "y": 0.0
+      },
+      {
+        "x": 0.987781286239624,
+        "y": 0.07001852244138718
+      }
+    ],
+    "Small rect. left bottom": [
+      {
+        "x": 0.6412760615348816,
+        "y": 0.08141666650772095
+      },
+      {
+        "x": 0.9925156235694885,
+        "y": 0.07180555909872055
+      }
+    ],
+    "Big rect. left bottom": [
+      {
+        "x": 0.6110937595367432,
+        "y": 0.22441665828227997
+      },
+      {
+        "x": 1.0,
+        "y": 0.22262036800384521
+      }
+    ],
+    "Side line left": [
+      {
+        "x": 0.663390576839447,
+        "y": 0.0
+      },
+      {
+        "x": 0.4101249873638153,
+        "y": 1.000009298324585
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 3,
+  "annotation_format": "SoccerNet_unified_v1"
+}

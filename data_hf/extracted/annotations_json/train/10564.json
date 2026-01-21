@@ -1,0 +1,63 @@
+{
+  "image_info": {
+    "file_name": "10564.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\10564.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.4984375,
+    "center_y": 0.6564814814814814,
+    "width": 0.996875,
+    "height": 0.6870370370370371,
+    "x_min": 0.0,
+    "y_min": 0.31296296296296294,
+    "x_max": 0.996875,
+    "y_max": 1.0,
+    "area": 0.6848900462962964,
+    "contour_area": 0.45114101080246916
+  },
+  "keypoints": {
+    "12_center_line_bottom": [
+      0.7852990149651381,
+      0.8333949415333881
+    ]
+  },
+  "original_lines": {
+    "Side line right": [
+      {
+        "x": 0.0,
+        "y": 0.3456389009952545
+      },
+      {
+        "x": 1.0,
+        "y": 0.3728194236755371
+      }
+    ],
+    "Side line bottom": [
+      {
+        "x": 0.607046902179718,
+        "y": 1.0000139474868774
+      },
+      {
+        "x": 0.8189452886581421,
+        "y": 0.8019444942474365
+      }
+    ],
+    "Middle line": [
+      {
+        "x": 0.0010937500046566129,
+        "y": 0.8174861669540405
+      },
+      {
+        "x": 0.7665156126022339,
+        "y": 0.8330138921737671
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 1,
+  "annotation_format": "SoccerNet_unified_v1"
+}

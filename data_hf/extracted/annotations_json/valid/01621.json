@@ -1,0 +1,97 @@
+{
+  "image_info": {
+    "file_name": "01621.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\valid\\01621.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.9465210262345679
+  },
+  "keypoints": {
+    "23_small_rect_right_bottom_pt1": [
+      0.15626106162858497,
+      0.34703772194474813
+    ],
+    "24_small_rect_right_bottom_pt2": [
+      0.8422199601699745,
+      0.3413711504148094
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.2174375057220459,
+        "y": 0.18113888800144196
+      },
+      {
+        "x": 0.22043749690055847,
+        "y": 0.8669583797454834
+      }
+    ],
+    "Goal right post right": [
+      {
+        "x": 0.1733437478542328,
+        "y": 0.0
+      },
+      {
+        "x": 0.1803593784570694,
+        "y": 0.5267221927642822
+      }
+    ],
+    "Goal right crossbar": [
+      {
+        "x": 0.18336719274520874,
+        "y": 0.0
+      },
+      {
+        "x": 0.2174375057220459,
+        "y": 0.18113888800144196
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.23346874117851257,
+        "y": 1.0
+      },
+      {
+        "x": 0.11522656679153442,
+        "y": 0.0
+      }
+    ],
+    "Small rect. right bottom": [
+      {
+        "x": 0.18436719477176666,
+        "y": 0.34680554270744324
+      },
+      {
+        "x": 0.8316640853881836,
+        "y": 0.34145835041999817
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.838671863079071,
+        "y": 0.3325555622577667
+      },
+      {
+        "x": 1.0050078630447388,
+        "y": 0.7458333373069763
+      }
+    ]
+  },
+  "dataset_split": "valid",
+  "total_keypoints": 2,
+  "annotation_format": "SoccerNet_unified_v1"
+}

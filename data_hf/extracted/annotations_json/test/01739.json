@@ -1,0 +1,95 @@
+{
+  "image_info": {
+    "file_name": "01739.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\test\\01739.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.7611111111111111,
+    "width": 1.0,
+    "height": 0.47777777777777775,
+    "x_min": 0.0,
+    "y_min": 0.5222222222222223,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 0.47777777777777775,
+    "contour_area": 0.3159654706790124
+  },
+  "keypoints": {
+    "17_big_rect_right_top_pt1": [
+      0.6820312016045676,
+      0.7056365712350113
+    ],
+    "21_small_rect_right_top_pt1": [
+      0.6982068108426032,
+      0.7568011770283721
+    ],
+    "22_small_rect_right_top_pt2": [
+      0.16167837672324012,
+      0.741976276207145
+    ],
+    "23_small_rect_right_bottom_pt1": [
+      0.7597127505090676,
+      0.9513488512875385
+    ]
+  },
+  "original_lines": {
+    "Big rect. right top": [
+      {
+        "x": 0.0,
+        "y": 0.7007361054420471
+      },
+      {
+        "x": 0.6765546798706055,
+        "y": 0.7055972218513489
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.0,
+        "y": 0.8515833616256714
+      },
+      {
+        "x": 0.1615000069141388,
+        "y": 0.7420971989631653
+      }
+    ],
+    "Small rect. right top": [
+      {
+        "x": 0.16605469584465027,
+        "y": 0.7420971989631653
+      },
+      {
+        "x": 0.6943437457084656,
+        "y": 0.7566944360733032
+      }
+    ],
+    "Small rect. right bottom": [
+      {
+        "x": 0.7572969198226929,
+        "y": 0.9513333439826965
+      },
+      {
+        "x": 0.0,
+        "y": 0.9464722275733948
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.6697109341621399,
+        "y": 0.6666666865348816
+      },
+      {
+        "x": 0.7750937342643738,
+        "y": 1.0
+      }
+    ]
+  },
+  "dataset_split": "test",
+  "total_keypoints": 4,
+  "annotation_format": "SoccerNet_unified_v1"
+}

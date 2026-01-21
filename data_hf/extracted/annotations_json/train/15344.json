@@ -1,0 +1,97 @@
+{
+  "image_info": {
+    "file_name": "15344.jpg",
+    "path": "F:\\Datasets\\SoccerNet\\Data\\calibration\\images\\train\\15344.jpg",
+    "width": 960,
+    "height": 540
+  },
+  "pitch_object": {
+    "class_id": 0,
+    "class_name": "pitch",
+    "center_x": 0.5,
+    "center_y": 0.5,
+    "width": 1.0,
+    "height": 1.0,
+    "x_min": 0.0,
+    "y_min": 0.0,
+    "x_max": 1.0,
+    "y_max": 1.0,
+    "area": 1.0,
+    "contour_area": 0.8242216435185186
+  },
+  "keypoints": {
+    "21_small_rect_right_top_pt1": [
+      0.5506312826053805,
+      0.300863039089081
+    ],
+    "22_small_rect_right_top_pt2": [
+      0.17668497389806442,
+      0.3380209993387444
+    ]
+  },
+  "original_lines": {
+    "Goal right post left": [
+      {
+        "x": 0.6144635677337646,
+        "y": 0.17512036859989166
+      },
+      {
+        "x": 0.6149010062217712,
+        "y": 0.4914722144603729
+      }
+    ],
+    "Goal right post right": [
+      {
+        "x": 0.72132807970047,
+        "y": 0.4592685401439667
+      },
+      {
+        "x": 0.7177969217300415,
+        "y": 0.7958148121833801
+      }
+    ],
+    "Goal right crossbar": [
+      {
+        "x": 0.6144427061080933,
+        "y": 0.1735740751028061
+      },
+      {
+        "x": 0.72132807970047,
+        "y": 0.4591388702392578
+      }
+    ],
+    "Small rect. right main": [
+      {
+        "x": 0.17668229341506958,
+        "y": 0.338009238243103
+      },
+      {
+        "x": 0.3275572657585144,
+        "y": 1.0
+      }
+    ],
+    "Small rect. right top": [
+      {
+        "x": 0.1769895851612091,
+        "y": 0.33799073100090027
+      },
+      {
+        "x": 0.5497187376022339,
+        "y": 0.3009537160396576
+      }
+    ],
+    "Side line right": [
+      {
+        "x": 0.4494895935058594,
+        "y": 0.0
+      },
+      {
+        "x": 0.7856614589691162,
+        "y": 1.0
+      }
+    ]
+  },
+  "dataset_split": "train",
+  "total_keypoints": 2,
+  "annotation_format": "SoccerNet_unified_v1"
+}
